@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-reduced-motion: no-preference)" srcset="assets/kiacoder-cube-loop.gif">
-  <img src="assets/kiacoder-cube-loop.png" width="100%" alt="Kiacoder: open source, graphics, and tech education. A cube rotates through a full turn, from wireframe to shaded and back.">
+  <source media="(prefers-reduced-motion: no-preference)" srcset="assets/kiacoder-cube-top.gif">
+  <img src="assets/kiacoder-cube-top.png" width="100%" alt="Kiacoder: open source, graphics, and tech education. An overhead view of a rotating cube, cycling from wireframe to shaded and back.">
 </picture>
 
 # Hey, I’m Kia 👋
