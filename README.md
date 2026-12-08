@@ -1,10 +1,21 @@
-<img src="assets/kiacoder-banner.svg" width="100%" alt="Kiacoder: open-source tools, graphics research, and tech education">
+<img src="assets/kiacoder-banner-motion.svg" width="100%" alt="Kiacoder: open-source tools, graphics research, and tech education">
 
 # Hey, I’m Kia 👋
 
 I’m **Kiarash Zare**, an independent developer and tech creator. I build things I wish existed, then write down what I learned so other people can build on them. Right now that means a game engine, network tools, a skills practice platform, and a robot who keeps finding ways into my videos.
 
 [**Explore my projects**](#projects) · [**Learn graphics**](https://github.com/kiacoder/black-engine/wiki/Graphics-Workshop) · [**Watch on YouTube**](https://www.youtube.com/@Kiacoder) · [**Practice on Hamrah Vision**](https://hamrahvision.com/arena/)
+
+## About me
+
+**15 years old (as of December 2026) · From Tehran, Iran**  
+**Born November 13, 2011 · 22 Aban 1390 (۲۲ آبان ۱۳۹۰)**
+
+I started with Scratch, made a 2D platformer in Unity, and later built a Python terminal app that basically went, “Press 1 to sign up. Press 2 to log in.” I learned Unreal by making an underwater cinematic with a sunken shipwreck. Now I’m building Black Engine because I want to understand how games draw those worlds in the first place.
+
+Outside coding, I swim, study languages, and have a cockatiel named Coco.
+
+<img src="assets/project-trace.svg" width="100%" alt="">
 
 ## Projects
 
@@ -23,6 +34,8 @@ I’m **Kiarash Zare**, an independent developer and tech creator. I build thing
 - **Web and mobile:** Django, PostgreSQL, JavaScript, HTML/CSS, Dart, and Flutter; Git and GitHub Actions for testing and releases.
 - **3D and video:** Blender modeling and rigging, 2.5D expressions, editable vector art, recording, and video editing.
 - **Teaching:** Hands-on tutorials, competition-style exercises, and defensive cybersecurity practice. I’m learning toward WorldSkills 2028 and sharing what I learn along the way.
+
+<img src="assets/pixel-trace.svg" width="100%" alt="">
 
 ## Build your first pixel
 

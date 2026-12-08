@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="64" viewBox="0 0 1200 64">
+  <style>
+    @media (prefers-reduced-motion: no-preference) { .signal { animation: trace-in 3s ease-out 1 both; } }
+    @keyframes trace-in { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+  </style>
+  <rect x="1" y="1" width="1198" height="62" rx="11" fill="#101D30"/>
+  <path d="M12 32H185V48H266V27H346V14H429V32H813V22H907V32H1188" opacity=".24" stroke="#85B9FF" stroke-width="2.2" fill="none"/>
+  <path class="signal" d="M12 32H185V48H266V27H346V14H429V32H813V22H907V32H1188" pathLength="1" stroke-dasharray="1" stroke="#85B9FF" stroke-width="2.2" stroke-linejoin="round" fill="none"/>
+  <rect x="182" y="29" width="6" height="6" rx="1.5" fill="#79E5C8" opacity=".72"/><rect x="263" y="29" width="6" height="6" rx="1.5" fill="#79E5C8" opacity=".72"/><rect x="426" y="29" width="6" height="6" rx="1.5" fill="#79E5C8" opacity=".72"/><rect x="810" y="29" width="6" height="6" rx="1.5" fill="#79E5C8" opacity=".72"/>
+</svg>
