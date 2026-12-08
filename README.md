@@ -1,74 +1,35 @@
-<div align="center">
+<img src="assets/kiacoder-banner.svg" width="100%" alt="Kiacoder: open-source tools, graphics research, and tech education">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0F2027,203A43,2C5364&height=220&section=header&text=Kiacoder&fontSize=90&fontAlignY=38&animation=twinkling&fontColor=7EE7D8" width="100%" alt="banner"/>
+# Hey, I’m Kia 👋
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3200&pause=900&color=7EE7D8&center=true&vCenter=true&width=680&lines=Network+Security+%26+Bypass+Toolkit;Builder+of+Blackout+Kit;Python+%2B+Go+engineer;Defender+of+the+open+internet" alt="typing"/>
+I’m **Kiarash Zare**, an independent developer and tech creator. I build things I wish existed, then write down what I learned so other people can build on them. Right now that means a game engine, network tools, a skills practice platform, and a robot who keeps finding ways into my videos.
 
-<p>
-  <img src="https://img.shields.io/badge/Location-Iran...%20Tehran...-7EE7D8?style=flat-square" alt="location"/>
-  <img src="https://img.shields.io/badge/Focus-Network%20tooling-203A43?style=flat-square" alt="focus"/>
-  <img src="https://img.shields.io/badge/Open--Source-MIT-7EE7D8?style=flat-square" alt="license"/>
-</p>
+[**Explore my projects**](#projects) · [**Learn graphics**](https://github.com/kiacoder/black-engine/wiki/Graphics-Workshop) · [**Watch on YouTube**](https://www.youtube.com/@Kiacoder) · [**Practice on Hamrah Vision**](https://hamrahvision.com/arena/)
 
-</div>
+## Projects
 
----
+| Project | What I build | Where to start |
+| --- | --- | --- |
+| **[Black Engine](https://github.com/kiacoder/black-engine)** | An experimental C++23 game engine and real-time renderer. **Black-Mesh** explores virtualized geometry; **Black-Horizon** covers lighting, atmosphere, and shadows. The native renderer targets Vulkan and Direct3D 12. | [Engine preview](https://github.com/kiacoder/black-engine/releases) · [Implementation evidence](https://github.com/kiacoder/black-engine/wiki/Implementation-Evidence-Guide) |
+| **[Blackout Kit](https://github.com/kiacoder/blackout-kit)** | A terminal-first network toolkit for Windows and Linux. I work on the CLI, configuration handling, connectivity diagnostics, and engine integration. | [Documentation](https://kiacoder.github.io/blackout-kit/) · [Source](https://github.com/kiacoder/blackout-kit) |
+| **[Blackout Kit Mobile](https://github.com/kiacoder/blackout-kit-mobile)** | A Flutter client for Android, with iOS development in progress. I work on native tunnel integration, configuration imports, and mobile reliability. | [Releases](https://github.com/kiacoder/blackout-kit-mobile/releases) · [Source](https://github.com/kiacoder/blackout-kit-mobile) |
+| **[Hamrah Vision](https://hamrahvision.com/)** | I work on the platform’s Django web experience, online assessments, and skill-practice arenas. | [Practice arenas](https://hamrahvision.com/arena/) |
+| **[Ahura · Kiacoder YouTube](https://www.youtube.com/@Kiacoder)** | Ahura is my robot VTuber character. I build his 2.5D face and 3D assets, then use Blender explainers, animation, and practical challenges to teach tech. | [Channel](https://www.youtube.com/@Kiacoder) |
 
-## What I build
+## What I work with
 
-I maintain **[Blackout Kit](https://github.com/kiacoder/blackout-kit)** — an open-source network security & bypass toolkit for Windows and Linux (17+ engines, encrypted vault, self-healing crash recovery, and a privacy-honest safety model). Recent work shipped an enterprise/RBAC layer, a developer SDK + plugin marketplace, and crash-safe VM recovery.
+- **Graphics and engine programming:** C++23, Vulkan, Direct3D 12, shaders, geometry LOD, lighting, and GPU validation.
+- **Networking and systems:** Python, Go integration, Windows and Linux, connection diagnostics, and release automation. I also work with Rust and C#.
+- **Web and mobile:** Django, PostgreSQL, JavaScript, HTML/CSS, Dart, and Flutter; Git and GitHub Actions for testing and releases.
+- **3D and video:** Blender modeling and rigging, 2.5D expressions, editable vector art, recording, and video editing.
+- **Teaching:** Hands-on tutorials, competition-style exercises, and defensive cybersecurity practice. I’m learning toward WorldSkills 2028 and sharing what I learn along the way.
 
-<div align="center">
+## Build your first pixel
 
-[![Blackout Kit](https://github-readme-stats-pi-eight-18.vercel.app/api/pin/?username=kiacoder&repo=blackout-kit&theme=tokyonight&hide_border=true)](https://github.com/kiacoder/blackout-kit)
+The **[Kiacoder Graphics & Rendering Wiki](https://github.com/kiacoder/black-engine/wiki)** explains computers and graphics beyond any one engine. Start with the [first rasterizer](https://github.com/kiacoder/black-engine/wiki/Tutorial-First-Rasterizer), follow the [hands-on workshop](https://github.com/kiacoder/black-engine/wiki/Graphics-Workshop), or go straight to the [research library](https://github.com/kiacoder/black-engine/wiki/Research-Library). The research pages separate what a paper reports, what I implemented, and what the tests actually proved.
 
-</div>
+## Build on my work
 
-## Tech stack
+I want people to be free to study, change, and build on my original code, including for commercial work. That’s why I use **0BSD** for original code where the repository’s license says it applies. Third-party components keep their own terms.
 
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,go,rust,c,cpp,linux,windows,github,git,vscode,html,css,sqlite,githubactions&theme=dark" alt="tech stack"/>
-
-</div>
-
-## GitHub stats
-
-<div align="center">
-
-<img src="https://github-readme-stats-pi-eight-18.vercel.app/api?username=kiacoder&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" height="180" alt="stats"/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=kiacoder&theme=tokyonight&hide_border=true" height="180" alt="streak"/>
-<img src="https://github-readme-stats-pi-eight-18.vercel.app/api/top-langs/?username=kiacoder&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="180" alt="top langs"/>
-
-</div>
-
-## My contributions
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kiacoder/kiacoder/output/github-contribution-grid-snake-dark.svg?palette=github-dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kiacoder/kiacoder/output/github-contribution-grid-snake.svg" />
-  <img alt="github contribution snake animation" src="https://raw.githubusercontent.com/kiacoder/kiacoder/output/github-contribution-grid-snake.svg" />
-</picture>
-
-</div>
-
-## Featured
-
-| Project | What it is |
-|---|---|
-| [Blackout Kit](https://github.com/kiacoder/blackout-kit) | Network security & bypass toolkit — 17+ engines, MCP server, encrypted vault, self-healing crash recovery, enterprise RBAC, Python SDK, plugin marketplace, REST API v2. |
-| [Blackout Kit Pages](https://kiacoder.github.io/blackout-kit/) | The project documentation site. |
-
-## Connect
-
-- GitHub: [@kiacoder](https://github.com/kiacoder)
-- Read the [Blackout Kit docs](https://kiacoder.github.io/blackout-kit/)
-- Want to contribute? See the [Contributing Guide](https://github.com/kiacoder/blackout-kit/blob/main/CONTRIBUTING.md)
-
-<div align="center">
-
-*Kiarash Zare*
-
-</div>
+If you’re starting out, build something small enough to finish. A triangle you can explain is a great first step. ✨

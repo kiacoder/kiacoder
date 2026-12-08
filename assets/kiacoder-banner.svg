@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="336" viewBox="0 0 1200 336" role="img" aria-labelledby="title description">
+  <title id="title">Kiacoder</title>
+  <desc id="description">A teal wireframe cube and orbit lines on a dark blue background. Open-source tools, graphics research, and tech education.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#081124"/><stop offset="1" stop-color="#112D45"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#90B9D2" stroke-opacity=".12"/>
+    </pattern>
+    <linearGradient id="wire" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#5EEAD4"/><stop offset="1" stop-color="#93C5FD"/>
+    </linearGradient>
+    <clipPath id="frame"><rect x="1" y="1" width="1198" height="334" rx="26"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="336" fill="url(#background)"/>
+    <rect x="720" width="480" height="336" fill="url(#grid)"/>
+    <path d="M762 261L1080 104M772 116L1119 234" stroke="#6DA9C8" stroke-opacity=".20" stroke-width="2"/>
+    <ellipse cx="966" cy="170" rx="174" ry="64" transform="rotate(-24 966 170)" fill="none" stroke="#79CDE0" stroke-opacity=".38" stroke-width="2" stroke-dasharray="6 8"/>
+    <g fill="#0C233A" stroke="url(#wire)" stroke-width="3" stroke-linejoin="round">
+      <path d="M963 52L1078 117L963 183L848 117Z" fill-opacity=".92"/>
+      <path d="M848 117L963 183V295L848 228Z" fill-opacity=".85"/>
+      <path d="M963 183L1078 117V228L963 295Z" fill-opacity=".72"/>
+      <path d="M906 84L1021 150V262M1021 84L906 150V262M848 172L963 239L1078 172" fill="none" stroke-opacity=".33"/>
+    </g>
+    <g fill="#71E6D7"><circle cx="963" cy="52" r="6"/><circle cx="1078" cy="117" r="6"/><circle cx="963" cy="183" r="6"/><circle cx="848" cy="117" r="5"/><circle cx="963" cy="295" r="5"/></g>
+    <path d="M64 252H665" stroke="#629AB7" stroke-opacity=".45"/>
+    <g font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+      <text x="64" y="82" font-size="21" font-weight="700" letter-spacing="3.3" fill="#6DE7D5">INDEPENDENT DEVELOPER</text>
+      <text x="60" y="177" font-size="86" font-weight="800" letter-spacing="-3" fill="#F2F9FF">Kiacoder</text>
+      <text x="65" y="224" font-size="29" font-weight="500" fill="#C5DDEC">Open source · Graphics · Tech education</text>
+    </g>
+    <g fill="#9EC7DB" font-family="ui-monospace, Consolas, monospace" font-size="17" letter-spacing="1.25">
+      <text x="65" y="285">BUILD IN PUBLIC</text>
+      <text x="279" y="285">TEACH WHAT WORKS</text>
+    </g>
+    <rect x="1" y="1" width="1198" height="334" rx="26" fill="none" stroke="#63849A" stroke-opacity=".40" stroke-width="2"/>
+  </g>
+</svg>
