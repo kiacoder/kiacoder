@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-reduced-motion: no-preference)" srcset="assets/kiacoder-cube-high-angle.gif">
-  <img src="assets/kiacoder-cube-high-angle.png" width="100%" alt="Kiacoder: open source, graphics, and tech education. A cube rotates in a high three-quarter view, showing its top and sides.">
+  <source media="(prefers-reduced-motion: no-preference)" srcset="assets/kiacoder-black-engine-logo.gif">
+  <img src="assets/kiacoder-black-engine-logo.png" width="100%" alt="Kiacoder: open source, graphics, and tech education. The Black Engine logo rotates in 3D, built from three black chamfered panels.">
 </picture>
 
 # Hey, I’m Kia 👋
