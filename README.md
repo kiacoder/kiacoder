@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-reduced-motion: no-preference)" srcset="assets/kiacoder-black-engine-logo.gif">
-  <img src="assets/kiacoder-black-engine-logo.png" width="100%" alt="Kiacoder: open source, graphics, and tech education. The Black Engine logo rotates in 3D, built from three black chamfered panels.">
+  <source media="(prefers-reduced-motion: no-preference)" srcset="assets/kiacoder-engine-assembly.gif">
+  <img src="assets/kiacoder-engine-assembly.png" width="100%" alt="Kiacoder: open source, graphics, and tech education. The flat Black Engine logo slides together, locks, then separates in a continuous loop.">
 </picture>
 
 # Hey, I’m Kia 👋
