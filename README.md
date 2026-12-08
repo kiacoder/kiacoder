@@ -1,4 +1,7 @@
-<img src="assets/kiacoder-banner-motion.svg" width="100%" alt="Kiacoder: open-source tools, graphics research, and tech education">
+<picture>
+  <source media="(prefers-reduced-motion: no-preference)" srcset="assets/kiacoder-render.gif">
+  <img src="assets/kiacoder-render.png" width="100%" alt="Kiacoder: open source, graphics, and tech education. A wireframe cube turns into a shaded render.">
+</picture>
 
 # Hey, I’m Kia 👋
 
@@ -14,8 +17,6 @@ I’m **Kiarash Zare**, an independent developer and tech creator. I build thing
 I started with Scratch, made a 2D platformer in Unity, and later built a Python terminal app that basically went, “Press 1 to sign up. Press 2 to log in.” I learned Unreal by making an underwater cinematic with a sunken shipwreck. Now I’m building Black Engine because I want to understand how games draw those worlds in the first place.
 
 Outside coding, I swim, study languages, and have a cockatiel named Coco.
-
-<img src="assets/project-trace.svg" width="100%" alt="">
 
 ## Projects
 
@@ -35,9 +36,12 @@ Outside coding, I swim, study languages, and have a cockatiel named Coco.
 - **3D and video:** Blender modeling and rigging, 2.5D expressions, editable vector art, recording, and video editing.
 - **Teaching:** Hands-on tutorials, competition-style exercises, and defensive cybersecurity practice. I’m learning toward WorldSkills 2028 and sharing what I learn along the way.
 
-<img src="assets/pixel-trace.svg" width="100%" alt="">
-
 ## Build your first pixel
+
+<picture>
+  <source media="(prefers-reduced-motion: no-preference)" srcset="assets/workshop-pixel-coverage.gif">
+  <img src="assets/workshop-pixel-coverage.png" width="100%" alt="Triangle rasterization comparison: one sample per pixel makes a hard edge; sixteen samples represent partial coverage.">
+</picture>
 
 The **[Kiacoder Graphics & Rendering Wiki](https://github.com/kiacoder/black-engine/wiki)** explains computers and graphics beyond any one engine. Start with the [first rasterizer](https://github.com/kiacoder/black-engine/wiki/Tutorial-First-Rasterizer), follow the [hands-on workshop](https://github.com/kiacoder/black-engine/wiki/Graphics-Workshop), or go straight to the [research library](https://github.com/kiacoder/black-engine/wiki/Research-Library). The research pages separate what a paper reports, what I implemented, and what the tests actually proved.
 
